@@ -1,0 +1,14 @@
+# Local build artifacts
+*.elf
+*.o
+__pycache__/
+/src/*.exe
+/src/*.dll
+/test_proxy
+/test_queue32
+
+# Local game files and settings (never commit these)
+TCHECO.EXE
+TCHECO.zip
+TchecoDisplay.ini
+TchecoDisplay.log
